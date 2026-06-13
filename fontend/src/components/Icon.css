@@ -1,0 +1,36 @@
+.icon { flex-shrink: 0; }
+
+.feature-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--blue-light);
+  color: var(--blue);
+  margin-bottom: 14px;
+}
+
+.stat-icon-inline {
+  display: inline-flex;
+  vertical-align: -2px;
+  margin-right: 2px;
+  color: #F59E0B;
+}
+
+.plan-badge-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.compare-check,
+.compare-dash {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.compare-check { color: var(--success); }
+.compare-dash { color: var(--subtle); }
